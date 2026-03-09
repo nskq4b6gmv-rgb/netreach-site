@@ -14,7 +14,7 @@ permalink: /contact
 
 For bug reports, feature requests, or general questions:
 
-**Email:** [support@netreach.app](mailto:support@netreach.app)
+**Email:** [sasidhar.cloud1@gmail.com](mailto:sasidhar.cloud1@gmail.com)
 
 Please include:
 - Your iOS version
